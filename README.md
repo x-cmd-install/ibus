@@ -14,7 +14,7 @@ x install ibus
 
 ## Code insight
 
-Total: **123,795** lines of code across **326** files in the top 5 languages.
+Total: **123,811** lines of code across **326** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.5.35` (2026-09-22)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 74 · **Open PRs**: 19 · **Closed issues**: 2397 · **Open issues**: 269 · **Commits**: 3641
+- **Releases**: 70 · **Merged PRs**: 75 · **Open PRs**: 17 · **Closed issues**: 2397 · **Open issues**: 269 · **Commits**: 3642
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 3 | 7 | 6 | 11 | 8 |
-| last60d | 2026-10-09 | 0 | 6 | 9 | 8 | 19 | 17 |
-| 90d | 2026-09-09 | 1 | 14 | 10 | 14 | 22 | 27 |
-| last180d | 2026-06-11 | 3 | 22 | 11 | 24 | 30 | 91 |
-| 360d | 2025-12-13 | 5 | 49 | 13 | 54 | 33 | 188 |
-| last720d | 2024-12-18 | 9 | 52 | 16 | 128 | 41 | 340 |
+| 30d | 2026-11-09 | 0 | 3 | 5 | 5 | 11 | 9 |
+| last60d | 2026-10-10 | 0 | 7 | 7 | 8 | 18 | 18 |
+| 90d | 2026-09-10 | 1 | 14 | 8 | 13 | 22 | 28 |
+| last180d | 2026-06-12 | 3 | 23 | 9 | 24 | 30 | 92 |
+| 360d | 2025-12-14 | 5 | 50 | 11 | 52 | 33 | 189 |
+| last720d | 2024-12-19 | 9 | 53 | 14 | 127 | 41 | 341 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:36:08Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:09:35Z._
