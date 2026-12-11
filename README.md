@@ -14,11 +14,11 @@ x install ibus
 
 ## Code insight
 
-Total: **123,811** lines of code across **326** files in the top 5 languages.
+Total: **123,812** lines of code across **326** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 57,111 | 7,155 | 8,062 | 107 |
+| C | 57,112 | 7,155 | 8,062 | 107 |
 | CHeader | 17,723 | 11,854 | 1,721 | 82 |
 | Autoconf | 13,316 | 147 | 181 | 37 |
 | Vala | 11,192 | 1,343 | 1,615 | 27 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.5.35` (2026-09-22)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 75 · **Open PRs**: 17 · **Closed issues**: 2398 · **Open issues**: 268 · **Commits**: 3642
+- **Releases**: 70 · **Merged PRs**: 76 · **Open PRs**: 16 · **Closed issues**: 2398 · **Open issues**: 268 · **Commits**: 3644
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 3 | 5 | 6 | 10 | 9 |
-| last60d | 2026-10-11 | 0 | 7 | 7 | 9 | 17 | 18 |
-| 90d | 2026-09-11 | 1 | 13 | 8 | 14 | 21 | 28 |
-| last180d | 2026-06-13 | 3 | 23 | 9 | 25 | 29 | 92 |
-| 360d | 2025-12-15 | 5 | 50 | 11 | 53 | 32 | 189 |
-| last720d | 2024-12-20 | 9 | 53 | 14 | 128 | 40 | 341 |
+| 30d | 2026-11-11 | 0 | 4 | 4 | 6 | 9 | 11 |
+| last60d | 2026-10-12 | 0 | 8 | 6 | 9 | 17 | 20 |
+| 90d | 2026-09-12 | 1 | 14 | 7 | 14 | 21 | 30 |
+| last180d | 2026-06-14 | 3 | 24 | 8 | 25 | 29 | 94 |
+| 360d | 2025-12-16 | 5 | 51 | 10 | 53 | 32 | 191 |
+| last720d | 2024-12-21 | 9 | 54 | 13 | 128 | 40 | 343 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:07Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:45:43Z._
