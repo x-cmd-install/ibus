@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,012 · **Forks**: 217 · **Open issues**: 2,666 · **Contributors**: 4
+- **Stars**: 1,012 · **Forks**: 217 · **Open issues**: 2,668 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 76 · **Open PRs**: 18 · **Closed issues**: 2398 · **Open issues**: 268 · **Commits**: 3644
+- **Releases**: 70 · **Merged PRs**: 76 · **Open PRs**: 18 · **Closed issues**: 2398 · **Open issues**: 270 · **Commits**: 3644
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 6 | 5 | 8 | 8 |
-| last60d | 2026-10-15 | 0 | 8 | 8 | 9 | 17 | 20 |
-| 90d | 2026-09-15 | 1 | 14 | 9 | 14 | 20 | 26 |
-| last180d | 2026-06-17 | 3 | 23 | 10 | 25 | 28 | 88 |
-| 360d | 2025-12-19 | 5 | 51 | 12 | 53 | 32 | 190 |
-| last720d | 2024-12-24 | 9 | 54 | 15 | 127 | 40 | 343 |
+| 30d | 2026-11-15 | 0 | 4 | 6 | 4 | 10 | 8 |
+| last60d | 2026-10-16 | 0 | 8 | 8 | 9 | 17 | 20 |
+| 90d | 2026-09-16 | 1 | 14 | 9 | 14 | 21 | 26 |
+| last180d | 2026-06-18 | 3 | 23 | 10 | 25 | 30 | 88 |
+| 360d | 2025-12-20 | 5 | 51 | 12 | 53 | 34 | 190 |
+| last720d | 2024-12-25 | 9 | 54 | 15 | 127 | 42 | 343 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:55:06Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:46:47Z._
