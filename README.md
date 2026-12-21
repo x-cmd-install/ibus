@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,013 · **Forks**: 217 · **Open issues**: 2,670 · **Contributors**: 4
+- **Stars**: 1,014 · **Forks**: 217 · **Open issues**: 2,670 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 4 | 6 | 5 | 11 | 8 |
-| last60d | 2026-10-21 | 0 | 8 | 7 | 10 | 17 | 20 |
-| 90d | 2026-09-21 | 1 | 12 | 9 | 13 | 21 | 26 |
-| last180d | 2026-06-23 | 3 | 23 | 10 | 25 | 31 | 88 |
-| 360d | 2025-12-25 | 5 | 51 | 12 | 53 | 35 | 190 |
-| last720d | 2024-12-30 | 9 | 54 | 15 | 127 | 43 | 343 |
+| 30d | 2026-11-21 | 0 | 4 | 6 | 5 | 11 | 6 |
+| last60d | 2026-10-22 | 0 | 8 | 7 | 10 | 17 | 20 |
+| 90d | 2026-09-22 | 1 | 11 | 9 | 13 | 21 | 22 |
+| last180d | 2026-06-24 | 3 | 23 | 10 | 25 | 31 | 85 |
+| 360d | 2025-12-26 | 5 | 51 | 12 | 53 | 35 | 189 |
+| last720d | 2024-12-31 | 9 | 54 | 15 | 127 | 43 | 343 |
 
 ## Release assets
 
@@ -78,6 +78,24 @@ Lowest-scoring checks:
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
+## Distribution status
+
+Reported by **296** distros on [repology.org](https://repology.org/project/ibus). **77** are ✅ on the latest upstream release, **201** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.35` | ✅ latest |
+| Debian 14 | `1.5.35` | ✅ latest |
+| Debian 13 | `1.5.32` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
+| Arch | `1.5.35` | ✅ latest |
+| Fedora rawhide | `1.5.35` | ✅ latest |
+| Nix unstable | `1.5.34` | ⚠️ outdated |
+| Void | `1.5.35` | ✅ latest |
+| Alpine edge | `1.5.35` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ibus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +105,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:21:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:56:16Z._
