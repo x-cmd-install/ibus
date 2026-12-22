@@ -14,11 +14,11 @@ x install ibus
 
 ## Code insight
 
-Total: **123,812** lines of code across **326** files in the top 5 languages.
+Total: **123,815** lines of code across **326** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 57,112 | 7,155 | 8,062 | 107 |
+| C | 57,115 | 7,155 | 8,062 | 107 |
 | CHeader | 17,723 | 11,854 | 1,721 | 82 |
 | Autoconf | 13,316 | 147 | 181 | 37 |
 | Vala | 11,192 | 1,343 | 1,615 | 27 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.5.35` (2026-09-22)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-21
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 76 · **Open PRs**: 18 · **Closed issues**: 2399 · **Open issues**: 271 · **Commits**: 3644
+- **Releases**: 70 · **Merged PRs**: 77 · **Open PRs**: 17 · **Closed issues**: 2400 · **Open issues**: 270 · **Commits**: 3645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 4 | 6 | 5 | 11 | 6 |
-| last60d | 2026-10-22 | 0 | 8 | 7 | 10 | 17 | 20 |
-| 90d | 2026-09-22 | 1 | 11 | 9 | 13 | 21 | 22 |
-| last180d | 2026-06-24 | 3 | 23 | 10 | 25 | 31 | 85 |
-| 360d | 2025-12-26 | 5 | 51 | 12 | 53 | 35 | 189 |
-| last720d | 2024-12-31 | 9 | 54 | 15 | 127 | 43 | 343 |
+| 30d | 2026-11-22 | 0 | 4 | 5 | 5 | 10 | 7 |
+| last60d | 2026-10-23 | 0 | 9 | 6 | 11 | 16 | 21 |
+| 90d | 2026-09-23 | 0 | 12 | 8 | 14 | 20 | 23 |
+| last180d | 2026-06-25 | 3 | 24 | 9 | 26 | 30 | 86 |
+| 360d | 2025-12-27 | 5 | 52 | 11 | 54 | 34 | 190 |
+| last720d | 2025-01-01 | 9 | 55 | 14 | 128 | 42 | 344 |
 
 ## Release assets
 
@@ -78,24 +78,6 @@ Lowest-scoring checks:
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
-## Distribution status
-
-Reported by **296** distros on [repology.org](https://repology.org/project/ibus). **77** are ✅ on the latest upstream release, **201** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.5.35` | ✅ latest |
-| Debian 14 | `1.5.35` | ✅ latest |
-| Debian 13 | `1.5.32` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
-| Arch | `1.5.35` | ✅ latest |
-| Fedora rawhide | `1.5.35` | ✅ latest |
-| Nix unstable | `1.5.34` | ⚠️ outdated |
-| Void | `1.5.35` | ✅ latest |
-| Alpine edge | `1.5.35` | ✅ latest |
-| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ibus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +87,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:56:16Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:35Z._
