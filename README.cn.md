@@ -58,12 +58,12 @@ x install ibus
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 4 | 5 | 5 | 10 | 7 |
-| last60d | 2026-10-23 | 0 | 9 | 6 | 11 | 16 | 21 |
-| 90d | 2026-09-23 | 0 | 12 | 8 | 14 | 20 | 23 |
-| last180d | 2026-06-25 | 3 | 24 | 9 | 26 | 30 | 86 |
-| 360d | 2025-12-27 | 5 | 52 | 11 | 54 | 34 | 190 |
-| last720d | 2025-01-01 | 9 | 55 | 14 | 128 | 42 | 344 |
+| 30d | 2026-11-23 | 0 | 4 | 5 | 5 | 10 | 7 |
+| last60d | 2026-10-24 | 0 | 9 | 6 | 11 | 16 | 21 |
+| 90d | 2026-09-24 | 0 | 12 | 8 | 14 | 20 | 23 |
+| last180d | 2026-06-26 | 3 | 24 | 9 | 26 | 30 | 86 |
+| 360d | 2025-12-28 | 5 | 52 | 11 | 54 | 34 | 190 |
+| last720d | 2025-01-02 | 9 | 55 | 14 | 127 | 42 | 344 |
 
 ## Release 资产
 
@@ -78,6 +78,24 @@ x install ibus
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ibus) 上共有 **295** 个发行版报告此项目。**76** 个 ✅ 已是最新上游版本，**201** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.5.35` | ✅ latest |
+| Debian 14 | `1.5.35` | ✅ latest |
+| Debian 13 | `1.5.32` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
+| Arch | `1.5.35` | ✅ latest |
+| Fedora rawhide | `1.5.35` | ✅ latest |
+| Nix unstable | `1.5.34` | ⚠️ outdated |
+| Void | `1.5.35` | ✅ latest |
+| Alpine edge | `1.5.35` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
+
 ## 改进这些数据
 
 ibus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ibus` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +105,4 @@ ibus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:36:36Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:17:48Z._

@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 4 | 5 | 5 | 10 | 7 |
-| last60d | 2026-10-23 | 0 | 9 | 6 | 11 | 16 | 21 |
-| 90d | 2026-09-23 | 0 | 12 | 8 | 14 | 20 | 23 |
-| last180d | 2026-06-25 | 3 | 24 | 9 | 26 | 30 | 86 |
-| 360d | 2025-12-27 | 5 | 52 | 11 | 54 | 34 | 190 |
-| last720d | 2025-01-01 | 9 | 55 | 14 | 128 | 42 | 344 |
+| 30d | 2026-11-23 | 0 | 4 | 5 | 5 | 10 | 7 |
+| last60d | 2026-10-24 | 0 | 9 | 6 | 11 | 16 | 21 |
+| 90d | 2026-09-24 | 0 | 12 | 8 | 14 | 20 | 23 |
+| last180d | 2026-06-26 | 3 | 24 | 9 | 26 | 30 | 86 |
+| 360d | 2025-12-28 | 5 | 52 | 11 | 54 | 34 | 190 |
+| last720d | 2025-01-02 | 9 | 55 | 14 | 127 | 42 | 344 |
 
 ## Release assets
 
@@ -78,6 +78,24 @@ Lowest-scoring checks:
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
+## Distribution status
+
+Reported by **295** distros on [repology.org](https://repology.org/project/ibus). **76** are ✅ on the latest upstream release, **201** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.35` | ✅ latest |
+| Debian 14 | `1.5.35` | ✅ latest |
+| Debian 13 | `1.5.32` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
+| Arch | `1.5.35` | ✅ latest |
+| Fedora rawhide | `1.5.35` | ✅ latest |
+| Nix unstable | `1.5.34` | ⚠️ outdated |
+| Void | `1.5.35` | ✅ latest |
+| Alpine edge | `1.5.35` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ibus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +105,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:35Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:17:47Z._
