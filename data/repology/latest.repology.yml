@@ -1,24 +1,4 @@
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.25
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: arch
-  subrepo: extra
-  srcname: ibus
-  binname: libibus
-  visiblename: libibus
-  version: 1.5.35
-  origversion: 1.5.35-1
-  status: newest
-  summary: IBus support library
-  licenses:
-    - LGPL-2.1-or-later
-- repo: arch
+- repo: manjaro_unstable
   subrepo: extra
   srcname: ibus
   binname: ibus
@@ -29,6 +9,33 @@
   summary: Intelligent input bus for Linux/Unix
   licenses:
     - LGPL-2.1-or-later
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.35
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.25
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.25
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: aerynos
   srcname: ibus
   visiblename: ibus
@@ -300,17 +307,6 @@
     - wpsinatra@gmail.com
   licenses:
     - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-man
-  visiblename: ibus-man
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (manual pages)
-  licenses:
-    - LGPL-2.1-or-later
 - repo: alpine_3_20
   subrepo: community
   srcname: ibus
@@ -439,17 +435,6 @@
   summary: Next Generation Input Bus for Linux (documentation)
   maintainers:
     - miyopan@e.email
-  licenses:
-    - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-devel-doc
-  visiblename: ibus-devel-doc
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (development files) (documentation)
   licenses:
     - LGPL-2.1-or-later
 - repo: alpine_3_21
@@ -582,17 +567,6 @@
     - miyopan@e.email
   licenses:
     - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-gtk3
-  visiblename: ibus-gtk3
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (Gtk+3 immodule)
-  licenses:
-    - LGPL-2.1-or-later
 - repo: alpine_3_22
   subrepo: community
   srcname: ibus
@@ -643,6 +617,17 @@
   summary: Next Generation Input Bus for Linux
   maintainers:
     - miyopan@e.email
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-x11
+  visiblename: ibus-x11
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (X11 support)
   licenses:
     - LGPL-2.1-or-later
 - repo: alpine_3_22
@@ -721,17 +706,6 @@
   summary: Next Generation Input Bus for Linux (documentation)
   maintainers:
     - miyopan@e.email
-  licenses:
-    - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-gtk4
-  visiblename: ibus-gtk4
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (Gtk4 immodule)
   licenses:
     - LGPL-2.1-or-later
 - repo: alpine_3_23
@@ -825,17 +799,6 @@
     - miyopan@e.email
   licenses:
     - LGPL-2.1-or-later
-- repo: openeuler_20_03_lts_sp3
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.23
-  origversion: 1.5.23-1.oe1
-  status: outdated
-  summary: Intelligent Input Bus for Linux OS
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
 - repo: alpine_3_24
   subrepo: community
   srcname: ibus
@@ -873,17 +836,6 @@
   summary: Next Generation Input Bus for Linux (documentation)
   maintainers:
     - miyopan@e.email
-  licenses:
-    - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-libs
-  visiblename: ibus-libs
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (libraries)
   licenses:
     - LGPL-2.1-or-later
 - repo: alpine_3_24
@@ -938,6 +890,15 @@
     - miyopan@e.email
   licenses:
     - LGPL-2.1-or-later
+- repo: chromebrew
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.30
+  origversion: null
+  status: outdated
+  summary: Next Generation Input Bus for Linux
+  licenses:
+    - LGPL-2.1
 - repo: alpine_3_24
   subrepo: community
   srcname: ibus
@@ -1016,17 +977,6 @@
     - miyopan@e.email
   licenses:
     - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-locale
-  visiblename: ibus-locale
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (locale data)
-  licenses:
-    - LGPL-2.1-or-later
 - repo: alpine_3_25
   subrepo: community
   srcname: ibus
@@ -1085,7 +1035,7 @@
   binname: ibus
   visiblename: ibus
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux
   maintainers:
@@ -1098,7 +1048,7 @@
   binname: ibus-bash-completion
   visiblename: ibus-bash-completion
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Bash completions for ibus
   maintainers:
@@ -1111,31 +1061,20 @@
   binname: ibus-dev
   visiblename: ibus-dev
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux (development files)
   maintainers:
     - miyopan@e.email
   licenses:
     - LGPL-2.1-or-later
-- repo: openeuler_20_03_lts_sp4
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.23
-  origversion: 1.5.23-2.oe2003sp4
-  status: outdated
-  summary: Intelligent Input Bus for Linux OS
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
 - repo: alpine_edge
   subrepo: community
   srcname: ibus
   binname: ibus-doc
   visiblename: ibus-doc
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux (documentation)
   maintainers:
@@ -1148,7 +1087,7 @@
   binname: ibus-emoji
   visiblename: ibus-emoji
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux (emojis)
   maintainers:
@@ -1161,7 +1100,7 @@
   binname: ibus-gtk3
   visiblename: ibus-gtk3
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux
   maintainers:
@@ -1174,7 +1113,7 @@
   binname: ibus-gtk4
   visiblename: ibus-gtk4
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Next Generation Input Bus for Linux
   maintainers:
@@ -1187,7 +1126,7 @@
   binname: ibus-lang
   visiblename: ibus-lang
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Languages for package ibus
   maintainers:
@@ -1200,7 +1139,7 @@
   binname: ibus-pyc
   visiblename: ibus-pyc
   version: 1.5.35
-  origversion: 1.5.35-r0
+  origversion: 1.5.35-r1
   status: newest
   summary: Precompiled Python bytecode for ibus
   maintainers:
@@ -1237,6 +1176,16 @@
     - LGPL-2.1 and Unicode
   categories:
     - System/Libraries
+- repo: crux_37
+  subrepo: contrib
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.32
+  origversion: null
+  status: outdated
+  summary: Next Generation Input Bus for Linux
+  maintainers:
+    - tbier@posteo.de
 - repo: altsisyphus
   srcname: ibus
   binnames:
@@ -1390,15 +1339,6 @@
     - aron@debian.org
     - cwryu@debian.org
     - osamu@debian.org
-- repo: slackware_15_0
-  subrepo: patches
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.25
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: ibus
@@ -1424,6 +1364,28 @@
     - aron@debian.org
     - cwryu@debian.org
     - osamu@debian.org
+- repo: arch
+  subrepo: extra
+  srcname: ibus
+  binname: libibus
+  visiblename: libibus
+  version: 1.5.35
+  origversion: 1.5.35-1
+  status: newest
+  summary: IBus support library
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch
+  subrepo: extra
+  srcname: ibus
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.35
+  origversion: 1.5.35-1
+  status: newest
+  summary: Intelligent input bus for Linux/Unix
+  licenses:
+    - LGPL-2.1-or-later
 - repo: aur
   srcname: ibus-git
   binname: ibus-git
@@ -1470,15 +1432,16 @@
   summary: Intelligent input bus for Linux/Unix
   licenses:
     - LGPL-2.1-or-later
-- repo: slackware_current
-  subrepo: slackware
-  binname: ibus
+- repo: crux_38
+  subrepo: contrib
+  srcname: ibus
   visiblename: ibus
   version: 1.5.35
   origversion: null
   status: newest
+  summary: Next Generation Input Bus for Linux
   maintainers:
-    - volkerdi@slackware.com
+    - tbier@posteo.de
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: ibus
@@ -1678,19 +1641,6 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: liguros_stable
-  srcname: app-i18n/ibus
-  visiblename: app-i18n/ibus
-  version: 1.5.30
-  origversion: 1.5.30-r1
-  status: legacy
-  summary: Intelligent Input Bus for Linux / Unix OS
-  maintainers:
-    - cjk@gentoo.org
-  licenses:
-    - LGPL-2.1
-  categories:
-    - app-i18n
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: ibus
@@ -1756,6 +1706,72 @@
 - repo: chimera
   subrepo: main
   srcname: ibus
+  binname: ibus-devel-doc
+  visiblename: ibus-devel-doc
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (development files) (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-gtk3
+  visiblename: ibus-gtk3
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (Gtk+3 immodule)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-gtk4
+  visiblename: ibus-gtk4
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (Gtk4 immodule)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-libs
+  visiblename: ibus-libs
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (libraries)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-locale
+  visiblename: ibus-locale
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (locale data)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
+  binname: ibus-man
+  visiblename: ibus-man
+  version: 1.5.34
+  origversion: 1.5.34-r3
+  status: outdated
+  summary: Intelligent Input Bus (manual pages)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chimera
+  subrepo: main
+  srcname: ibus
   binname: ibus-pycache
   visiblename: ibus-pycache
   version: 1.5.34
@@ -1775,55 +1791,6 @@
   summary: Intelligent Input Bus (Wayland support)
   licenses:
     - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
-  srcname: ibus
-  binname: ibus-x11
-  visiblename: ibus-x11
-  version: 1.5.34
-  origversion: 1.5.34-r3
-  status: outdated
-  summary: Intelligent Input Bus (X11 support)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: chromebrew
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.30
-  origversion: null
-  status: outdated
-  summary: Next Generation Input Bus for Linux
-  licenses:
-    - LGPL-2.1
-- repo: crux_37
-  subrepo: contrib
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.32
-  origversion: null
-  status: outdated
-  summary: Next Generation Input Bus for Linux
-  maintainers:
-    - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.35
-  origversion: null
-  status: newest
-  summary: Next Generation Input Bus for Linux
-  maintainers:
-    - tbier@posteo.de
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.25
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: debian_11
   subrepo: bullseye/main
   srcname: ibus
@@ -1976,7 +1943,7 @@
     - python3-ibus-1.0
   visiblename: ibus
   version: 1.5.35
-  origversion: 1.5.35-1
+  origversion: 1.5.35-2
   status: newest
   maintainers:
     - debian-input-method@lists.debian.org
@@ -2067,6 +2034,17 @@
     - osamu@debian.org
   categories:
     - utils
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ibus
+  binname: libibus
+  visiblename: libibus
+  version: 1.5.35
+  origversion: 1.5.35-1
+  status: newest
+  summary: IBus support library
+  licenses:
+    - LGPL-2.1-or-later
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: ibus
@@ -2085,7 +2063,7 @@
     - python3-ibus-1.0
   visiblename: ibus
   version: 1.5.35
-  origversion: 1.5.35-1
+  origversion: 1.5.35-2
   status: newest
   maintainers:
     - debian-input-method@lists.debian.org
@@ -2213,32 +2191,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: ibus
-  binnames:
-    - ibus
-    - ibus-libs
-    - ibus-gtk2
-    - ibus-gtk3
-    - ibus-gtk4
-    - ibus-setup
-    - ibus-wayland
-    - ibus-panel
-    - ibus-xinit
-    - ibus-devel
-    - ibus-devel-docs
-    - ibus-desktop-testing
-    - ibus-tests
-  visiblename: ibus
-  version: 1.5.31~beta2
-  origversion: 1.5.31~beta2-3.fc41
-  status: legacy
-  summary: Intelligent Input Bus for Linux OS
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: ibus
   binnames:
@@ -2264,20 +2216,7 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: liguros_stable
-  srcname: app-i18n/ibus
-  visiblename: app-i18n/ibus
-  version: 1.5.31
-  origversion: 1.5.31-r1
-  status: outdated
-  summary: Intelligent Input Bus for Linux / Unix OS
-  maintainers:
-    - cjk@gentoo.org
-  licenses:
-    - LGPL-2.1
-  categories:
-    - app-i18n
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: ibus
   binnames:
@@ -2295,8 +2234,8 @@
     - ibus-desktop-testing
     - ibus-tests
   visiblename: ibus
-  version: 1.5.32~rc2
-  origversion: 1.5.32~rc2-1.fc42
+  version: 1.5.31~beta2
+  origversion: 1.5.31~beta2-3.fc41
   status: legacy
   summary: Intelligent Input Bus for Linux OS
   licenses:
@@ -2324,6 +2263,32 @@
   version: 1.5.32
   origversion: 1.5.32-3.fc42
   status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: ibus
+  binnames:
+    - ibus
+    - ibus-libs
+    - ibus-gtk2
+    - ibus-gtk3
+    - ibus-gtk4
+    - ibus-setup
+    - ibus-wayland
+    - ibus-panel
+    - ibus-xinit
+    - ibus-devel
+    - ibus-devel-docs
+    - ibus-desktop-testing
+    - ibus-tests
+  visiblename: ibus
+  version: 1.5.32~rc2
+  origversion: 1.5.32~rc2-1.fc42
+  status: legacy
   summary: Intelligent Input Bus for Linux OS
   licenses:
     - LGPL-2.1-or-later
@@ -2489,6 +2454,19 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
+- repo: liguros_develop
+  srcname: app-i18n/ibus
+  visiblename: app-i18n/ibus
+  version: 1.5.34
+  origversion: 1.5.34-r2
+  status: legacy
+  summary: Intelligent Input Bus for Linux / Unix OS
+  maintainers:
+    - cjk@gentoo.org
+  licenses:
+    - LGPL-2.1
+  categories:
+    - app-i18n
 - repo: fedora_rawhide
   subrepo: development
   srcname: ibus
@@ -2597,15 +2575,6 @@
     - osamu@debian.org
   categories:
     - utils
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.25
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: liguros_stable
   srcname: app-i18n/ibus
   visiblename: app-i18n/ibus
@@ -2632,12 +2601,25 @@
     - LGPL-2.1
   categories:
     - app-i18n
-- repo: liguros_develop
+- repo: liguros_stable
   srcname: app-i18n/ibus
   visiblename: app-i18n/ibus
-  version: 1.5.35
-  origversion: null
-  status: newest
+  version: 1.5.30
+  origversion: 1.5.30-r1
+  status: legacy
+  summary: Intelligent Input Bus for Linux / Unix OS
+  maintainers:
+    - cjk@gentoo.org
+  licenses:
+    - LGPL-2.1
+  categories:
+    - app-i18n
+- repo: liguros_stable
+  srcname: app-i18n/ibus
+  visiblename: app-i18n/ibus
+  version: 1.5.31
+  origversion: 1.5.31-r1
+  status: outdated
   summary: Intelligent Input Bus for Linux / Unix OS
   maintainers:
     - cjk@gentoo.org
@@ -2648,9 +2630,9 @@
 - repo: liguros_develop
   srcname: app-i18n/ibus
   visiblename: app-i18n/ibus
-  version: 1.5.34
-  origversion: 1.5.34-r2
-  status: legacy
+  version: 1.5.35
+  origversion: null
+  status: newest
   summary: Intelligent Input Bus for Linux / Unix OS
   maintainers:
     - cjk@gentoo.org
@@ -2705,23 +2687,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: ibus
-  binname: libibus
-  visiblename: libibus
+  binname: ibus
+  visiblename: ibus
   version: 1.5.35
   origversion: 1.5.35-1
   status: newest
-  summary: IBus support library
+  summary: Intelligent input bus for Linux/Unix
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_stable
   subrepo: extra
   srcname: ibus
-  binname: ibus
-  visiblename: ibus
+  binname: libibus
+  visiblename: libibus
   version: 1.5.35
   origversion: 1.5.35-1
   status: newest
-  summary: Intelligent input bus for Linux/Unix
+  summary: IBus support library
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_testing
@@ -2744,28 +2726,6 @@
   origversion: 1.5.35-1
   status: newest
   summary: IBus support library
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ibus
-  binname: libibus
-  visiblename: libibus
-  version: 1.5.35
-  origversion: 1.5.35-1
-  status: newest
-  summary: IBus support library
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ibus
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.35
-  origversion: 1.5.35-1
-  status: newest
-  summary: Intelligent input bus for Linux/Unix
   licenses:
     - LGPL-2.1-or-later
 - repo: nix_stable_24_05
@@ -2916,12 +2876,12 @@
     - inputmethods
 - repo: openbsd
   srcname: inputmethods/ibus
-  binname: ibus-gtk3
+  binname: ibus-gtk4
   visiblename: inputmethods/ibus
   version: 1.5.35
   origversion: null
   status: newest
-  summary: IBus IM module for GTK3
+  summary: IBus IM module for GTK4
   maintainers:
     - ajacoutot@openbsd.org
   categories:
@@ -2940,16 +2900,38 @@
     - inputmethods
 - repo: openbsd
   srcname: inputmethods/ibus
-  binname: ibus-gtk4
+  binname: ibus-gtk3
   visiblename: inputmethods/ibus
   version: 1.5.35
   origversion: null
   status: newest
-  summary: IBus IM module for GTK4
+  summary: IBus IM module for GTK3
   maintainers:
     - ajacoutot@openbsd.org
   categories:
     - inputmethods
+- repo: openeuler_20_03_lts_sp3
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.23
+  origversion: 1.5.23-1.oe1
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: openeuler_20_03_lts_sp4
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.23
+  origversion: 1.5.23-2.oe2003sp4
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: ibus
   binnames:
@@ -3203,15 +3185,6 @@
     - osamu@debian.org
   categories:
     - utils
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.35
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: openmamba
   subrepo: base
   srcname: ibus
@@ -3393,7 +3366,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: ibus
   binnames:
     - ibus
@@ -3420,7 +3393,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: ibus
   binnames:
     - ibus
@@ -3460,15 +3433,6 @@
     - LGPLv2.1
   categories:
     - app
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.25
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: pkgsrc_2026_2
   srcname: inputmethod/ibus
   binname: ibus
@@ -3727,6 +3691,70 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+- repo: slackware_15_0
+  subrepo: patches
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.25
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.35
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.25
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.25
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slitaz_x86_64
+  srcname: ibus
+  binname: ibus
+  visiblename: ibus
+  version: 1.5.35
+  origversion: null
+  status: newest
+  summary: Intelligent Input Bus for Linux / Unix OS
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - LGPL2.1
+  categories:
+    - utilities
+- repo: slitaz_x86_64
+  srcname: ibus
+  binname: ibus-dev
+  visiblename: ibus-dev
+  version: 1.5.35
+  origversion: null
+  status: newest
+  summary: Intelligent Input Bus for Linux / Unix OS, development files (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - LGPL2.1
+  categories:
+    - development
 - repo: solus
   srcname: ibus
   binname: ibus
@@ -4101,6 +4129,57 @@
     - osamu@debian.org
   categories:
     - utils
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/main
+  srcname: ibus
+  binnames:
+    - ibus
+    - ibus-data
+    - ibus-tests
+    - libibus-1.0-5
+    - libibus-1.0-dev
+    - ibus-gtk
+    - ibus-gtk3
+    - ibus-gtk4
+    - ibus-wayland
+    - ibus-doc
+    - gir1.2-ibus-1.0
+    - python3-ibus-1.0
+  visiblename: ibus
+  version: 1.5.35
+  origversion: 1.5.35-2
+  status: newest
+  maintainers:
+    - debian-input-method@lists.debian.org
+    - aron@debian.org
+    - cwryu@debian.org
+    - osamu@debian.org
+  categories:
+    - utils
+- repo: vaur
+  srcname: ibus-git
+  binname: libibus-git
+  visiblename: libibus-git
+  version: 1.5.34.beta1.r39.g29bc7de
+  origversion: 1.5.34.beta1.r39.g29bc7de-1
+  status: rolling
+  summary: IBus support library
+  maintainers:
+    - staticnoise@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: ibus-git
+  binname: ibus-git
+  visiblename: ibus-git
+  version: 1.5.34.beta1.r39.g29bc7de
+  origversion: 1.5.34.beta1.r39.g29bc7de-1
+  status: rolling
+  summary: Intelligent input bus for Linux/Unix
+  maintainers:
+    - staticnoise@aur
+  licenses:
+    - LGPL-2.1-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ibus
@@ -4189,19 +4268,6 @@
   summary: Intelligent input bus for Linux/Unix
   maintainers:
     - wonkru-dev@proton.me
-- repo: cygwin
-  srcname: ibus
-  binname: libibus-emoji-dialog1.0-devel
-  visiblename: libibus-emoji-dialog1.0-devel
-  version: 1.5.15
-  origversion: 1.5.15-1
-  status: outdated
-  summary: IBus X Input Module framework
-  maintainers:
-    - orphaned@cygwin
-  categories:
-    - Libs
-  vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
   srcname: ibus
@@ -4232,12 +4298,25 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
-- repo: centos_stream_8
+- repo: centos_7
+  subrepo: updates
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.17
+  origversion: 1.5.17-14.el7_9
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_8
   subrepo: AppStream
   srcname: ibus
   visiblename: ibus
   version: 1.5.19
-  origversion: 1.5.19-14.el8
+  origversion: 1.5.19-13.el8
   status: outdated
   summary: Intelligent Input Bus for Linux OS
   maintainers:
@@ -4247,14 +4326,46 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
+- repo: centos_8
+  subrepo: AppStream
   srcname: ibus
   visiblename: ibus
   version: 1.5.19
   origversion: 1.5.19-14.el8_5
   status: outdated
   summary: Intelligent Input Bus for Linux OS
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: AppStream
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.19
+  origversion: 1.5.19-12.el8
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: AppStream
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.19
+  origversion: 1.5.19-13.el8
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  maintainers:
+    - bugs@centos.org
   licenses:
     - LGPLv2+
   categories:
@@ -4334,70 +4445,25 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
-- repo: centos_7
-  subrepo: updates
+- repo: cygwin
   srcname: ibus
+  binname: ibus
   visiblename: ibus
-  version: 1.5.17
-  origversion: 1.5.17-14.el7_9
+  version: 1.5.15
+  origversion: 1.5.15-1
   status: outdated
-  summary: Intelligent Input Bus for Linux OS
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_8
-  subrepo: AppStream
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.19
-  origversion: 1.5.19-13.el8
-  status: outdated
-  summary: Intelligent Input Bus for Linux OS
+  summary: IBus X Input Module framework
   maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+
+    - orphaned@cygwin
   categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_8
-  subrepo: AppStream
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.19
-  origversion: 1.5.19-14.el8_5
-  status: outdated
-  summary: Intelligent Input Bus for Linux OS
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
+    - X11
   vulnerable: true
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: ibus
   visiblename: ibus
   version: 1.5.19
-  origversion: 1.5.19-12.el8
-  status: outdated
-  summary: Intelligent Input Bus for Linux OS
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: AppStream
-  srcname: ibus
-  visiblename: ibus
-  version: 1.5.19
-  origversion: 1.5.19-13.el8
+  origversion: 1.5.19-14.el8
   status: outdated
   summary: Intelligent Input Bus for Linux OS
   maintainers:
@@ -4435,19 +4501,6 @@
   vulnerable: true
 - repo: cygwin
   srcname: ibus
-  binname: ibus
-  visiblename: ibus
-  version: 1.5.15
-  origversion: 1.5.15-1
-  status: outdated
-  summary: IBus X Input Module framework
-  maintainers:
-    - orphaned@cygwin
-  categories:
-    - X11
-  vulnerable: true
-- repo: cygwin
-  srcname: ibus
   binname: ibus-debuginfo
   visiblename: ibus-debuginfo
   version: 1.5.15
@@ -4458,6 +4511,19 @@
     - orphaned@cygwin
   categories:
     - Debug
+  vulnerable: true
+- repo: cygwin
+  srcname: ibus
+  binname: libibus-emoji-dialog1.0-devel
+  visiblename: libibus-emoji-dialog1.0-devel
+  version: 1.5.15
+  origversion: 1.5.15-1
+  status: outdated
+  summary: IBus X Input Module framework
+  maintainers:
+    - orphaned@cygwin
+  categories:
+    - Libs
   vulnerable: true
 - repo: cygwin
   srcname: ibus
@@ -4563,6 +4629,19 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: ibus
+  visiblename: ibus
+  version: 1.5.19
+  origversion: 1.5.19-14.el8_5
+  status: outdated
+  summary: Intelligent Input Bus for Linux OS
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
 - repo: pclinuxos
   srcname: ibus
   visiblename: ibus
@@ -4619,36 +4698,6 @@
     - utilities
   vulnerable: true
 - repo: slitaz_i486
-  srcname: ibus
-  binname: ibus-dev
-  visiblename: ibus-dev
-  version: 1.4.2
-  origversion: null
-  status: outdated
-  summary: Intelligent Input Bus for Linux / Unix OS, development files (development files)
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - LGPL2.1
-  categories:
-    - development
-  vulnerable: true
-- repo: slitaz_x86_64
-  srcname: ibus
-  binname: ibus
-  visiblename: ibus
-  version: 1.4.2
-  origversion: null
-  status: outdated
-  summary: Intelligent Input Bus for Linux / Unix OS
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - LGPL2.1
-  categories:
-    - utilities
-  vulnerable: true
-- repo: slitaz_x86_64
   srcname: ibus
   binname: ibus-dev
   visiblename: ibus-dev
