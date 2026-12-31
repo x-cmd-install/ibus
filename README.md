@@ -30,8 +30,8 @@ Overall score: **3.9 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,016 · **Forks**: 222 · **Open issues**: 2,671 · **Contributors**: 4
+- **Stars**: 1,016 · **Forks**: 223 · **Open issues**: 2,672 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 79 · **Open PRs**: 20 · **Closed issues**: 2402 · **Open issues**: 269 · **Commits**: 3650
+- **Releases**: 71 · **Merged PRs**: 79 · **Open PRs**: 22 · **Closed issues**: 2402 · **Open issues**: 270 · **Commits**: 3650
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 4 | 6 | 3 | 8 | 7 |
-| last60d | 2026-10-31 | 1 | 10 | 8 | 12 | 15 | 23 |
-| 90d | 2026-10-01 | 1 | 13 | 11 | 15 | 19 | 28 |
-| last180d | 2026-07-03 | 4 | 26 | 12 | 28 | 28 | 91 |
-| 360d | 2026-01-04 | 6 | 54 | 14 | 54 | 33 | 195 |
-| last720d | 2025-01-09 | 10 | 56 | 17 | 128 | 41 | 349 |
+| 30d | 2026-12-01 | 1 | 2 | 8 | 1 | 9 | 7 |
+| last60d | 2026-11-01 | 1 | 10 | 10 | 11 | 16 | 23 |
+| 90d | 2026-10-02 | 1 | 13 | 13 | 15 | 20 | 28 |
+| last180d | 2026-07-04 | 4 | 26 | 14 | 28 | 28 | 91 |
+| 360d | 2026-01-05 | 6 | 54 | 16 | 54 | 34 | 195 |
+| last720d | 2025-01-10 | 10 | 56 | 19 | 128 | 42 | 349 |
 
 ## Release assets
 
@@ -78,6 +78,24 @@ Lowest-scoring checks:
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
+## Distribution status
+
+Reported by **299** distros on [repology.org](https://repology.org/project/ibus). **80** are ✅ on the latest upstream release, **198** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.35` | ✅ latest |
+| Debian 14 | `1.5.35` | ✅ latest |
+| Debian 13 | `1.5.32` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
+| Arch | `1.5.35` | ✅ latest |
+| Fedora rawhide | `1.5.35` | ✅ latest |
+| Nix unstable | `1.5.34` | ⚠️ outdated |
+| Void | `1.5.35` | ✅ latest |
+| Alpine edge | `1.5.35` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ibus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +105,4 @@ Install metadata for ibus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:52:45Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:53:55Z._

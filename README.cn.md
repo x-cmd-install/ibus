@@ -30,8 +30,8 @@ x install ibus
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -48,22 +48,22 @@ x install ibus
 
 ## 流行度
 
-- **Star**: 1,016 · **Fork**: 222 · **开放 issue**: 2,671 · **贡献者**: 4
+- **Star**: 1,016 · **Fork**: 223 · **开放 issue**: 2,672 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 79 · **开放 PR**: 20 · **已关闭 issue**: 2402 · **开放 issue**: 269 · **提交数**: 3650
+- **发布数**: 71 · **已合并 PR**: 79 · **开放 PR**: 22 · **已关闭 issue**: 2402 · **开放 issue**: 270 · **提交数**: 3650
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 4 | 6 | 3 | 8 | 7 |
-| last60d | 2026-10-31 | 1 | 10 | 8 | 12 | 15 | 23 |
-| 90d | 2026-10-01 | 1 | 13 | 11 | 15 | 19 | 28 |
-| last180d | 2026-07-03 | 4 | 26 | 12 | 28 | 28 | 91 |
-| 360d | 2026-01-04 | 6 | 54 | 14 | 54 | 33 | 195 |
-| last720d | 2025-01-09 | 10 | 56 | 17 | 128 | 41 | 349 |
+| 30d | 2026-12-01 | 1 | 2 | 8 | 1 | 9 | 7 |
+| last60d | 2026-11-01 | 1 | 10 | 10 | 11 | 16 | 23 |
+| 90d | 2026-10-02 | 1 | 13 | 13 | 15 | 20 | 28 |
+| last180d | 2026-07-04 | 4 | 26 | 14 | 28 | 28 | 91 |
+| 360d | 2026-01-05 | 6 | 54 | 16 | 54 | 34 | 195 |
+| last720d | 2025-01-10 | 10 | 56 | 19 | 128 | 42 | 349 |
 
 ## Release 资产
 
@@ -78,6 +78,24 @@ x install ibus
 | [ibus-1.5.35.tar.xz](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz) | 1.2 MiB | `other` |
 | [ibus-1.5.35.tar.xz.sha256sum](https://github.com/ibus/ibus/releases/download/1.5.35/ibus-1.5.35.tar.xz.sha256sum) | 85 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ibus) 上共有 **299** 个发行版报告此项目。**80** 个 ✅ 已是最新上游版本，**198** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.5.35` | ✅ latest |
+| Debian 14 | `1.5.35` | ✅ latest |
+| Debian 13 | `1.5.32` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.34~rc2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.29` | ⚠️ outdated |
+| Arch | `1.5.35` | ✅ latest |
+| Fedora rawhide | `1.5.35` | ✅ latest |
+| Nix unstable | `1.5.34` | ⚠️ outdated |
+| Void | `1.5.35` | ✅ latest |
+| Alpine edge | `1.5.35` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.35` | ✅ latest |
+
 ## 改进这些数据
 
 ibus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ibus` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +105,4 @@ ibus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:52:46Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:53:56Z._
